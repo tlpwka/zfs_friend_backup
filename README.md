@@ -1,10 +1,11 @@
+Script use local snapshots alreay in place, don´t tuch or delete them  
 On remote PC:
-REMOTE_USER="<USER NAME for SSH key>"
-REMOTE_HOST="<IP>"
-create ssh key for user session 
-DST_POOL="REMOTE POOL NAME"
+REMOTE_USER="USER NAME for SSH key"  
+REMOTE_HOST="IP"  
+create ssh key for user session  
+DST_POOL="REMOTE POOL NAME"  
 
-On local ps
+On local pc
 SRC_POOL="SOURCE POOL NAME"
 SSH_KEY="/home/<private_ssh_key_location>" <- put key from remote PC
 REMOTE_ROOT="${DST_POOL}/BACKUP DATASET PATH/NAME"  # all datasets will be created under that root
