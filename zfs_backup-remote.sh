@@ -5,8 +5,8 @@ IFS=$'\n\t'
 REMOTE_USER="<USER NAME for SSH key>"
 REMOTE_HOST="<IP>"
 SSH_KEY="/home/<private_ssh_key_location>"
-SRC_POOL="Data_VM"
-DST_POOL="Data_VM"
+SRC_POOL="SOURCE POOL NAME"
+DST_POOL="REMOTE POOL NAME"
 REMOTE_ROOT="${DST_POOL}/BACKUP DATASET PATH/NAME"  # all datasets will be created under that root
 
 LOCAL_DATASETS=(
