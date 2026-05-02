@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 IFS=$'\n\t'
-
+# script use local snapshots, don´t tuch or delete them
 REMOTE_USER="<USER NAME for SSH key>"
 REMOTE_HOST="<IP>"
 SSH_KEY="/home/<private_ssh_key_location>"
