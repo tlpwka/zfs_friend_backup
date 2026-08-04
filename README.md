@@ -1,4 +1,4 @@
-Script use local snapshots alreay in place, don´t tuch or delete them  
+Script use local snapshots already in place, don´t touch or delete them  
 On remote PC:
 REMOTE_USER="USER NAME for SSH key"  
 REMOTE_HOST="IP"  
